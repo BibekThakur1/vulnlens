@@ -36,4 +36,4 @@ AI-powered security auditor for web applications. Detects vulnerabilities in you
 ## 🚀 Quick Start
 
 ### 1. Installation
-```bash
+https://github.com/BibekThakur1/vulnlens.git
